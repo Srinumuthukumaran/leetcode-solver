@@ -5,6 +5,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0016-3sum-closest/) | Medium |
@@ -25,6 +26,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0006-zigzag-conversion/) | Medium |
 | [0020-valid-parentheses](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0022-generate-parentheses/) | Medium |
@@ -48,6 +50,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0542-01-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0542-01-matrix/) | Medium |
@@ -447,4 +450,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
