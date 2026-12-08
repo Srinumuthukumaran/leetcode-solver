@@ -182,6 +182,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0224-basic-calculator](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0258-add-digits](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0268-missing-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -353,6 +354,7 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0258-add-digits/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 ## Prime Factorization
@@ -366,6 +368,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0258-add-digits/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0832-flipping-an-image](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0867-transpose-matrix/) | Easy |
