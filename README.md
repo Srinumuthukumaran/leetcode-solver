@@ -199,6 +199,7 @@
 | [1492-the-kth-factor-of-n](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1518-water-bottles](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1518-water-bottles/) | Easy |
 | [2217-find-palindrome-with-fixed-length](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2217-find-palindrome-with-fixed-length/) | Medium |
+| [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
@@ -385,6 +386,7 @@
 | [1260-shift-2d-grid](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1260-shift-2d-grid/) | Easy |
 | [1518-water-bottles](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1518-water-bottles/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1920-build-array-from-permutation/) | Easy |
+| [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
