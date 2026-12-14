@@ -18,7 +18,6 @@ class Solution {
                 }
                 count = Math.max(count,right - left+1);
 
-                right = i;
             }
         }
         return count;
