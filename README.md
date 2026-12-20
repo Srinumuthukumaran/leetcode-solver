@@ -34,6 +34,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0224-basic-calculator](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0415-add-strings](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0415-add-strings/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0504-base-7](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0504-base-7/) | Easy |
@@ -195,6 +196,7 @@
 | [0258-add-digits](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0268-missing-number/) | Easy |
+| [0415-add-strings](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0415-add-strings/) | Easy |
 | [0504-base-7](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0504-base-7/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0836-rectangle-overlap/) | Easy |
@@ -388,6 +390,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0258-add-digits/) | Easy |
+| [0415-add-strings](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0415-add-strings/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0832-flipping-an-image](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0867-transpose-matrix/) | Easy |
