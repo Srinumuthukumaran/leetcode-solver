@@ -119,6 +119,7 @@
 | [1672-richest-customer-wealth](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1920-build-array-from-permutation/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
@@ -398,6 +399,7 @@
 | [1260-shift-2d-grid](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1260-shift-2d-grid/) | Easy |
 | [1518-water-bottles](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1518-water-bottles/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1920-build-array-from-permutation/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Geometry
@@ -457,6 +459,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1672-richest-customer-wealth/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
