@@ -73,6 +73,7 @@
 | [0018-4sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0018-4sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0035-search-insert-position/) | Easy |
+| [0074-search-a-2d-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0075-sort-colors/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -304,6 +305,7 @@
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0035-search-insert-position/) | Easy |
+| [0074-search-a-2d-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -444,6 +446,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0463-island-perimeter/) | Easy |
 | [0542-01-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0542-01-matrix/) | Medium |
