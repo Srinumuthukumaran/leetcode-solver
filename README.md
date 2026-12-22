@@ -11,6 +11,7 @@
 | [0016-3sum-closest](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0075-sort-colors/) | Medium |
+| [0141-linked-list-cycle](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0283-move-zeroes/) | Easy |
@@ -139,6 +140,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0141-linked-list-cycle](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0169-majority-element](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0268-missing-number/) | Easy |
@@ -491,6 +493,7 @@
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Manacher
@@ -512,5 +515,6 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0142-linked-list-cycle-ii/) | Medium |
 <!---LeetCode Topics End-->
