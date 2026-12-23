@@ -415,6 +415,7 @@
 | [1518-water-bottles](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1518-water-bottles/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Geometry
@@ -523,4 +524,5 @@
 | [0142-linked-list-cycle-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0234-palindrome-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 <!---LeetCode Topics End-->
