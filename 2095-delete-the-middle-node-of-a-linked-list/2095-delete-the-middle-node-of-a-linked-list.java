@@ -13,8 +13,9 @@ class Solution {
         if(head == null || head.next == null){
             return null;
         }
-        ListNode slow = head;
-        ListNode fast = head.next.next;
+        ListNode dummy = new ListNode(0,head);
+        ListNode slow = dummy;
+        ListNode fast = head;
 
         while(fast!=null && fast.next!=null){
             slow = slow.next;
@@ -22,6 +23,6 @@ class Solution {
 
         }
         slow.next = slow.next.next;
-        return head;
+        return dummy.next;
     }
 }
