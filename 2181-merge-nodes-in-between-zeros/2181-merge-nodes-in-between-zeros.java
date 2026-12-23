@@ -19,10 +19,10 @@ class Solution {
                 sum+=nextSum.val;
                 nextSum = nextSum.next;
             }
-            Modify.val = sum;
-            nextSum = nextSum.next;
-            Modify.next = nextSum;
-            Modify = Modify.next;
+            Modify.val = sum; //4
+            nextSum = nextSum.next; //(5th Node)4
+            Modify.next = nextSum;//(5th Node)4
+            Modify = Modify.next;//(5th Node)4
         }
         return head.next;
     }
