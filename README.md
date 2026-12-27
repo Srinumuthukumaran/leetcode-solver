@@ -102,6 +102,7 @@
 | [0542-01-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0566-reshape-the-matrix/) | Easy |
+| [0575-distribute-candies](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0575-distribute-candies/) | Easy |
 | [0695-max-area-of-island](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -154,6 +155,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0567-permutation-in-string/) | Medium |
+| [0575-distribute-candies](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0575-distribute-candies/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [1763-longest-nice-substring](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1763-longest-nice-substring/) | Easy |
