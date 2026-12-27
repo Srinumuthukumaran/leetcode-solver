@@ -56,6 +56,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,6 +226,7 @@
 | [2217-find-palindrome-with-fixed-length](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2217-find-palindrome-with-fixed-length/) | Medium |
 | [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3894-traffic-signal-color/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -424,6 +426,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3894-traffic-signal-color/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
