@@ -139,6 +139,7 @@
 | [2217-find-palindrome-with-fixed-length](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2217-find-palindrome-with-fixed-length/) | Medium |
 | [2540-minimum-common-value](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2540-minimum-common-value/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3452-sum-of-good-numbers](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3452-sum-of-good-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
