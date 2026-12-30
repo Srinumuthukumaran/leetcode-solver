@@ -196,6 +196,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0845-longest-mountain-in-array](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0845-longest-mountain-in-array/) | Medium |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -230,6 +231,7 @@
 | [1518-water-bottles](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1518-water-bottles/) | Easy |
 | [2217-find-palindrome-with-fixed-length](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2217-find-palindrome-with-fixed-length/) | Medium |
 | [3100-water-bottles-ii](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3100-water-bottles-ii/) | Medium |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3894-traffic-signal-color/) | Easy |
 ## Pigeonhole Principle
