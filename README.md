@@ -338,6 +338,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0704-binary-search](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -543,4 +544,8 @@
 | [0234-palindrome-linked-list](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0234-palindrome-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
