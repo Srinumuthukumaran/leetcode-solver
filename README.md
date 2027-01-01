@@ -329,6 +329,7 @@
 | [1934-confirmation-rate](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1934-confirmation-rate/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [3220-odd-and-even-transactions](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3220-odd-and-even-transactions/) | Medium |
+| [3421-find-students-who-improved](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3421-find-students-who-improved/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
