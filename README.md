@@ -328,6 +328,7 @@
 | [1907-count-salary-categories](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1907-count-salary-categories/) | Medium |
 | [1934-confirmation-rate](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1934-confirmation-rate/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
+| [3220-odd-and-even-transactions](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3220-odd-and-even-transactions/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
