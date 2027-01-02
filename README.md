@@ -330,6 +330,7 @@
 | [1978-employees-whose-manager-left-the-company](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [3220-odd-and-even-transactions](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3220-odd-and-even-transactions/) | Medium |
 | [3421-find-students-who-improved](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3421-find-students-who-improved/) | Medium |
+| [3436-find-valid-emails](https://github.com/Srinumuthukumaran/leetcode-solver/tree/main/3436-find-valid-emails/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
